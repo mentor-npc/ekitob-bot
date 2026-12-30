@@ -1,0 +1,11 @@
+.env
+kitoblar/
+sahifa/
+muqova/
+fayl_id.json
+tunnel_hosts
+__pycache__/
+*.db
+*.session
+cloudflare/fayllar/
+cloudflare/malumot.js

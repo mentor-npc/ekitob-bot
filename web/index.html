@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elektron kutubxona. Andijon shahar 6-son texnikumi</title>
+<link rel="icon" href="/logo.webp">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<canvas id="qor" aria-hidden="true"></canvas>
+<main id="bosh">
+  <header>
+    <div class="nomlar">
+      <img src="/logo.webp" alt="" width="76" height="72">
+      <div>
+        <p class="texnikum">Andijon shahar 6-son texnikumi</p>
+        <h1>Elektron kutubxona</h1>
+        <p id="soni">Javon ochilmoqda…</p>
+      </div>
+    </div>
+    <label class="qidiruv">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Kitob yoki muallif" autocomplete="off" enterkeyhint="search" aria-label="Kitob qidirish">
+    </label>
+    <nav id="bolimlar" aria-label="Bo‘limlar"></nav>
+  </header>
+  <section id="davom" hidden>
+    <h2>O‘qishda davom eting</h2>
+    <div class="qator" id="davomRoyxat"></div>
+  </section>
+  <div id="turlar" class="qator chiplar"></div>
+  <section id="javon" class="javon" aria-live="polite"></section>
+  <div id="bosh_holat" class="bosh-holat" hidden></div>
+  <footer>Andijon shahar 6-son texnikumi kutubxonasi</footer>
+</main>
+
+<div id="parda" hidden></div>
+<section id="varaq" role="dialog" aria-modal="true" aria-labelledby="vNom" hidden>
+  <button class="yop" id="vYop" aria-label="Yopish">×</button>
+  <div class="v-tepa">
+    <img id="vRasm" alt="">
+    <div>
+      <p id="vTur" class="tur"></p>
+      <h2 id="vNom"></h2>
+      <p id="vMuallif" class="muallif"></p>
+      <p id="vMalumot" class="malumot"></p>
+    </div>
+  </div>
+  <div class="v-asosiy">
+    <button class="asosiy" id="vOqi">O‘qish</button>
+    <button class="yurak" id="vLike"></button>
+  </div>
+  <div class="v-tugmalar">
+    <button id="vYukla">Yuklab olish</button>
+    <button id="vSaqla">Saqlash</button>
+    <button id="vUlash">Ulashish</button>
+  </div>
+</section>
+
+<section id="oquvchi" hidden>
+  <div class="o-tepa">
+    <button id="oYop" aria-label="Kitobni yopish">←</button>
+    <span id="oNom"></span>
+    <button id="oKichik" aria-label="Kichraytirish">−</button>
+    <button id="oKatta" aria-label="Kattalashtirish">+</button>
+  </div>
+  <div id="betlar" tabindex="0"></div>
+  <div class="o-past">
+    <input id="oSurgich" type="range" min="1" value="1" aria-label="Sahifaga o‘tish">
+    <output id="oBet"></output>
+  </div>
+</section>
+<div id="xabar" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
